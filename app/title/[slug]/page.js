@@ -40,6 +40,7 @@ export default async function TitlePage({ params }) {
             <Score label="Critics" pct={t.criticPct} verdict={t.criticVerdict} sahi={t.criticSahi} total={t.criticTotal} />
             <Score label="Audience" pct={t.audiencePct} verdict={t.audienceVerdict} sahi={t.audienceSahi} total={t.audienceTotal} noun="ratings" />
           </div>
+          {!t.certified && <p className="gap muted">{t.certifiedGap}</p>}
           <p className="title-syn">{t.synopsis}</p>
           <dl className="facts">
             <div><dt>Language</dt><dd>{t.language}</dd></div>

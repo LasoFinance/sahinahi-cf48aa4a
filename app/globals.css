@@ -167,6 +167,7 @@ p { margin: 0; }
 .title-name { font-size: clamp(40px, 6vw, 84px); letter-spacing: -0.035em; font-variation-settings: "SOFT" 100, "opsz" 144; }
 .title-scores { display: flex; gap: 44px; flex-wrap: wrap; padding: 18px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
 .title-syn { font-size: 18px; max-width: 60ch; }
+.gap { font-size: 14px; margin-top: -6px; }
 .facts { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 14px 24px; margin: 0; }
 .facts div { border-top: 1px solid var(--rule); padding-top: 8px; }
 .facts dt { font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-2); font-weight: 600; }
@@ -254,7 +255,7 @@ textarea { resize: vertical; min-height: 78px; }
   .title-main { display: contents; }
   .title-name { grid-column: 2; grid-row: 1; font-size: 36px; align-self: end; }
   .title-main > .cert { grid-column: 2; grid-row: 2; }
-  .title-scores, .title-syn, .facts { grid-column: 1 / -1; }
+  .title-scores, .title-syn, .facts, .gap { grid-column: 1 / -1; }
   .title-syn { font-size: 16px; }
   .facts { grid-template-columns: 1fr 1fr; gap: 12px 16px; }
   .lead-copy .cert, .title-main > .cert { justify-self: start; }

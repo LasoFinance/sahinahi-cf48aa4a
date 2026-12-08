@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { sahiPct, isCertified, verdictOf } from "../lib/scores.js";
+import { sahiPct, isCertified, verdictOf, certifiedGap } from "../lib/scores.js";
 import { criticReviewsFor } from "../lib/critics.js";
 import { filterTitles } from "../lib/filter.js";
 import { TITLES, LANGUAGES } from "../data/titles.js";
@@ -44,4 +44,9 @@ test("filters: search, language, genre, type", () => {
   assert.ok(filterTitles(all, { lang: "Kannada" }).every((t) => t.language === "Kannada"));
   assert.ok(filterTitles(all, { genre: "Horror" }).every((t) => t.genres.includes("Horror")));
   assert.ok(filterTitles(all, { type: "series" }).every((t) => t.type === "series"));
+});
+
+test("certifiedGap explains a missing badge", () => {
+  assert.equal(certifiedGap({ criticSahi: 9, criticTotal: 12, audienceSahi: 18, audienceTotal: 22 }), null);
+  assert.match(certifiedGap({ criticSahi: 5, criticTotal: 6, audienceSahi: 10, audienceTotal: 12 }), /only 6 critic reviews/);
 });
