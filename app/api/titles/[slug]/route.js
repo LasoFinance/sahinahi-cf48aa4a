@@ -8,5 +8,5 @@ export async function GET(_req, { params }) {
   const t = await getTitle(slug);
   if (!t) return NextResponse.json({ error: "Not found." }, { status: 404 });
   const { synopsis, popularity, trending, ...rest } = t;
-  return NextResponse.json(rest, { headers: { "Cache-Control": "public, s-maxage=5, stale-while-revalidate=5" } });
+  return NextResponse.json(rest, { headers: { "Cache-Control": "no-store" } });
 }

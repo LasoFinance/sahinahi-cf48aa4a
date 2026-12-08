@@ -29,7 +29,9 @@ export default async function Home() {
           </div>
           {lead.certified && <CertifiedBadge />}
         </div>
-        <ol className="lead-list" aria-label="Also trending">
+        <div className="lead-side">
+          <p className="lead-list-head"><span>Also trending</span><span>Critics</span></p>
+          <ol className="lead-list" aria-label="Also trending">
           {trending.slice(1, 6).map((t, i) => (
             <li key={t.slug}>
               <Link href={`/title/${t.slug}`}>
@@ -40,6 +42,7 @@ export default async function Home() {
             </li>
           ))}
         </ol>
+        </div>
       </section>
 
       <Shelf title="Trending" href="/browse?sort=trending" items={trending.slice(0, 12)} ranked />
