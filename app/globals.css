@@ -249,8 +249,15 @@ textarea { resize: vertical; min-height: 78px; }
   .f-actions { grid-column: 1 / -1; justify-content: flex-start; }
   .grid { grid-template-columns: repeat(2, 1fr); gap: 26px 14px; }
   .shelf-row { grid-auto-columns: 138px; gap: 14px; }
-  .title-top { grid-template-columns: 1fr; }
-  .title-poster { max-width: 200px; }
+  .title-top { grid-template-columns: 112px 1fr; gap: 14px 16px; align-items: start; }
+  .title-poster { grid-column: 1; grid-row: 1 / span 2; }
+  .title-main { display: contents; }
+  .title-name { grid-column: 2; grid-row: 1; font-size: 36px; align-self: end; }
+  .title-main > .cert { grid-column: 2; grid-row: 2; }
+  .title-scores, .title-syn, .facts { grid-column: 1 / -1; }
+  .title-syn { font-size: 16px; }
+  .facts { grid-template-columns: 1fr 1fr; gap: 12px 16px; }
+  .lead-copy .cert, .title-main > .cert { justify-self: start; }
   .title-scores { gap: 28px; }
   .reviews { grid-template-columns: 1fr; }
   .rate { grid-template-columns: 1fr; padding: 18px; }
