@@ -1,4 +1,4 @@
-// Poster thumbnails from each title's English Wikipedia article (promotional art, shown for identification).
+// Poster thumbnails from each title's Wikipedia article (English; Panchayat from Bengali, The Family Man from Hindi Wikipedia) (promotional art, shown for identification).
 export const POSTERS = {
  "12th-fail": "/posters/12th-fail.jpeg",
  "laapataa-ladies": "/posters/laapataa-ladies.jpg",
@@ -21,10 +21,10 @@ export const POSTERS = {
  "dawshom-awbotaar": "/posters/dawshom-awbotaar.jpeg",
  "sairat": "/posters/sairat.jpg",
  "baipan-bhari-deva": "/posters/baipan-bhari-deva.jpg",
- "panchayat": null,
+ "panchayat": "/posters/panchayat.jpg",
  "scam-1992": "/posters/scam-1992.png",
  "kota-factory": "/posters/kota-factory.jpg",
- "the-family-man": null,
+ "the-family-man": "/posters/the-family-man.jpeg",
  "kerala-crime-files": "/posters/kerala-crime-files.png"
 };
 export const WIKI = {

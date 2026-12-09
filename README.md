@@ -29,7 +29,7 @@ SahiNahi is an Indian take on Rotten Tomatoes. *Sahi* (सही) means fresh, a
 | Bengali | Aparajito, Dawshom Awbotaar |
 | Marathi | Sairat, Baipan Bhari Deva |
 
-Release dates, directors and cast were checked against Wikipedia and Wikidata. Posters are the thumbnails from each title's English Wikipedia article; Panchayat and The Family Man have no poster there and use a typographic card.
+Release dates, directors and cast were checked against Wikipedia and Wikidata. Posters are the thumbnails from each title's Wikipedia article (English Wikipedia, except Panchayat from Bengali Wikipedia and The Family Man from Hindi Wikipedia, which have no poster on the English article). A typographic card is the fallback if a poster is ever missing.
 
 **Seed reviews.** Critic reviews come from a seed critic panel written for this demo. Each title's number of Sahi and Nahi verdicts follows its broad critical reception, but the reviewers and lines are not real critics or quotes, and the site says so. Each title also starts with a small seed audience count; every verdict users post is added on top. Kerala Crime Files has 83% from only 6 critic reviews, so it shows how the minimum-review rule keeps a title from being certified.
 
